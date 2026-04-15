@@ -54,6 +54,8 @@
       };
     in
     {
+      templates = import ./dev-shells;
+
       nixosConfigurations = {
         desktop = nixpkgs.lib.nixosSystem {
           system = "x86_64-linux";
